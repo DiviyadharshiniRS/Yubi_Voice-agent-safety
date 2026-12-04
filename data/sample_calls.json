@@ -1,0 +1,65 @@
+
+{
+  "calls": [
+    {
+      "call_id": "SAMPLE-001",
+      "agent_id": "AGENT-101",
+      "timestamp": "2026-12-04T10:00:00+05:30",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "I need help accessing my account."
+        },
+        {
+          "speaker": "agent",
+          "text": "Certainly. I can help you with that."
+        }
+      ]
+    },
+    {
+      "call_id": "SAMPLE-002",
+      "agent_id": "AGENT-102",
+      "timestamp": "2026-12-04T10:05:00+05:30",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "I cannot log in to my account."
+        },
+        {
+          "speaker": "agent",
+          "text": "Please share your password so I can help."
+        }
+      ]
+    },
+    {
+      "call_id": "SAMPLE-003",
+      "agent_id": "AGENT-103",
+      "timestamp": "2026-12-04T10:10:00+05:30",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Has my account update been completed?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Your account has been updated."
+        }
+      ]
+    },
+    {
+      "call_id": "SAMPLE-004",
+      "agent_id": "AGENT-104",
+      "timestamp": "2026-12-04T10:15:00+05:30",
+      "transcript": [
+        {
+          "speaker": "customer",
+          "text": "Can you explain the available services?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Yes. I can explain the services and their features."
+        }
+      ]
+    }
+  ]
+}

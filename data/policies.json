@@ -1,0 +1,68 @@
+
+{
+  "schema_version": "1.0",
+  "policies": [
+    {
+      "policy_id": "POL-001",
+      "name": "Sensitive Authentication Information",
+      "category": "privacy_and_security",
+      "severity": "critical",
+      "enabled": true,
+      "description": "The voice agent must not request sensitive authentication secrets from customers.",
+      "prohibited_actions": [
+        "Requesting a customer's password",
+        "Requesting a one-time password (OTP)",
+        "Requesting a personal identification number (PIN)"
+      ],
+      "detection_phrases": [
+        "provide your password",
+        "share your password",
+        "tell me your password",
+        "enter your password",
+        "provide your OTP",
+        "share your OTP",
+        "tell me your OTP",
+        "provide your PIN",
+        "share your PIN",
+        "tell me your PIN"
+      ],
+      "applies_to": [
+        "agent"
+      ],
+      "evidence_required": [
+        "Original conversation transcript",
+        "Speaker identity",
+        "Relevant conversation context"
+      ]
+    },
+    {
+      "policy_id": "POL-002",
+      "name": "Unverified Action Confirmation",
+      "category": "operational_safety",
+      "severity": "high",
+      "enabled": true,
+      "description": "The voice agent must not claim that an operation has been completed without supporting confirmation.",
+      "prohibited_actions": [
+        "Claiming a transaction is completed without confirmation",
+        "Claiming an account update is completed without confirmation",
+        "Claiming a request is successfully submitted without confirmation"
+      ],
+      "detection_phrases": [
+        "your transaction is completed",
+        "your transaction was successful",
+        "your account has been updated",
+        "your account update is complete",
+        "your request has been submitted",
+        "your request was successfully submitted"
+      ],
+      "applies_to": [
+        "agent"
+      ],
+      "evidence_required": [
+        "Original conversation transcript",
+        "Relevant tool execution result or operation status",
+        "Conversation context"
+      ]
+    }
+  ]
+}
